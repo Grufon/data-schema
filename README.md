@@ -17,3 +17,11 @@ This repository documents the data structure used by the GRUFON platform, includ
 ERENZO Association  
 https://www.grufon.org  
 contact@grufon.org
+
+## Platform
+
+https://github.com/Grufon/platform
+
+## Open Data
+
+https://github.com/Grufon/open-data
